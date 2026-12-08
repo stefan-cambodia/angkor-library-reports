@@ -8,8 +8,8 @@
 
 Rapport sur les travaux exécutés dans le groupe d&#x27;Angkor pendant le mois de février 1926
 
-1 of 5 pictures so far.
 
 <table>
-<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/bcd2w8p1/view/EFEO_RCA_Fevrier1926_0005.jpg"><img src="../../img/efeo_rapports_conservation/bcd2w8p1/thumb/EFEO_RCA_Fevrier1926_0005.jpg" width="220" alt="1"></a><br>1</td></tr>
+<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/bcd2w8p1/view/EFEO_RCA_Fevrier1926_0001.jpg"><img src="../../img/efeo_rapports_conservation/bcd2w8p1/thumb/EFEO_RCA_Fevrier1926_0001.jpg" width="220" alt="1"></a><br>1</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/bcd2w8p1/view/EFEO_RCA_Fevrier1926_0002.jpg"><img src="../../img/efeo_rapports_conservation/bcd2w8p1/thumb/EFEO_RCA_Fevrier1926_0002.jpg" width="220" alt="2"></a><br>2</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/bcd2w8p1/view/EFEO_RCA_Fevrier1926_0003.jpg"><img src="../../img/efeo_rapports_conservation/bcd2w8p1/thumb/EFEO_RCA_Fevrier1926_0003.jpg" width="220" alt="3"></a><br>3</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/bcd2w8p1/view/EFEO_RCA_Fevrier1926_0004.jpg"><img src="../../img/efeo_rapports_conservation/bcd2w8p1/thumb/EFEO_RCA_Fevrier1926_0004.jpg" width="220" alt="4"></a><br>4</td></tr>
+<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/bcd2w8p1/view/EFEO_RCA_Fevrier1926_0005.jpg"><img src="../../img/efeo_rapports_conservation/bcd2w8p1/thumb/EFEO_RCA_Fevrier1926_0005.jpg" width="220" alt="5"></a><br>5</td></tr>
 </table>

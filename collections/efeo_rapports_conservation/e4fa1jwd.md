@@ -8,8 +8,7 @@
 
 Rapport mensuel - Décembre 1910
 
-2 of 3 pictures so far.
 
 <table>
-<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/e4fa1jwd/view/EFEO_RCA_Decembre1910_0002.jpg"><img src="../../img/efeo_rapports_conservation/e4fa1jwd/thumb/EFEO_RCA_Decembre1910_0002.jpg" width="220" alt="1"></a><br>1</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/e4fa1jwd/view/EFEO_RCA_Decembre1910_0003.jpg"><img src="../../img/efeo_rapports_conservation/e4fa1jwd/thumb/EFEO_RCA_Decembre1910_0003.jpg" width="220" alt="2"></a><br>2</td></tr>
+<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/e4fa1jwd/view/EFEO_RCA_Decembre1910_0001.jpg"><img src="../../img/efeo_rapports_conservation/e4fa1jwd/thumb/EFEO_RCA_Decembre1910_0001.jpg" width="220" alt="1"></a><br>1</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/e4fa1jwd/view/EFEO_RCA_Decembre1910_0002.jpg"><img src="../../img/efeo_rapports_conservation/e4fa1jwd/thumb/EFEO_RCA_Decembre1910_0002.jpg" width="220" alt="2"></a><br>2</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/e4fa1jwd/view/EFEO_RCA_Decembre1910_0003.jpg"><img src="../../img/efeo_rapports_conservation/e4fa1jwd/thumb/EFEO_RCA_Decembre1910_0003.jpg" width="220" alt="3"></a><br>3</td></tr>
 </table>

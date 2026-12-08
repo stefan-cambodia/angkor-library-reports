@@ -8,8 +8,7 @@
 
 Rapport mensuel - Novembre 1909
 
-2 of 4 pictures so far.
 
 <table>
-<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/c84fxeh0/view/EFEO_RCA_Novembre1909_0002.jpg"><img src="../../img/efeo_rapports_conservation/c84fxeh0/thumb/EFEO_RCA_Novembre1909_0002.jpg" width="220" alt="1"></a><br>1</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/c84fxeh0/view/EFEO_RCA_Novembre1909_0004.jpg"><img src="../../img/efeo_rapports_conservation/c84fxeh0/thumb/EFEO_RCA_Novembre1909_0004.jpg" width="220" alt="2"></a><br>2</td></tr>
+<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/c84fxeh0/view/EFEO_RCA_Novembre1909_0001.jpg"><img src="../../img/efeo_rapports_conservation/c84fxeh0/thumb/EFEO_RCA_Novembre1909_0001.jpg" width="220" alt="1"></a><br>1</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/c84fxeh0/view/EFEO_RCA_Novembre1909_0002.jpg"><img src="../../img/efeo_rapports_conservation/c84fxeh0/thumb/EFEO_RCA_Novembre1909_0002.jpg" width="220" alt="2"></a><br>2</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/c84fxeh0/view/EFEO_RCA_Novembre1909_0003.jpg"><img src="../../img/efeo_rapports_conservation/c84fxeh0/thumb/EFEO_RCA_Novembre1909_0003.jpg" width="220" alt="3"></a><br>3</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/c84fxeh0/view/EFEO_RCA_Novembre1909_0004.jpg"><img src="../../img/efeo_rapports_conservation/c84fxeh0/thumb/EFEO_RCA_Novembre1909_0004.jpg" width="220" alt="4"></a><br>4</td></tr>
 </table>

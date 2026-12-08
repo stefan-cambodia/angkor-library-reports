@@ -4,9 +4,9 @@ The reports of the Conservation d'Angkor, 1908 to 1973, page by page, to browse 
 
 | Collection | Documents | Licence |
 |---|---|---|
-| [EFEO reports of the Conservation](collections/efeo_rapports_conservation/README.md) | 196 | CC-BY-4.0 |
+| [EFEO reports of the Conservation](collections/efeo_rapports_conservation/README.md) | 324 | CC-BY-4.0 |
 
-3742 pictures are still being fetched from NAKALA: they will be added.
+2725 pictures are still being fetched from NAKALA: they will be added.
 
 ## Licence
 

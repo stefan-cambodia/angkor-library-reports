@@ -8,8 +8,8 @@
 
 Rapport sur les travaux exécutés dans le groupe d&#x27;Angkor pendant le mois d&#x27;avril 1921
 
-2 of 6 pictures so far.
 
 <table>
-<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/31abhdug/view/EFEO_RCA_Avril1921_0002.jpg"><img src="../../img/efeo_rapports_conservation/31abhdug/thumb/EFEO_RCA_Avril1921_0002.jpg" width="220" alt="1"></a><br>1</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/31abhdug/view/EFEO_RCA_Avril1921_0006.jpg"><img src="../../img/efeo_rapports_conservation/31abhdug/thumb/EFEO_RCA_Avril1921_0006.jpg" width="220" alt="2"></a><br>2</td></tr>
+<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/31abhdug/view/EFEO_RCA_Avril1921_0001.jpg"><img src="../../img/efeo_rapports_conservation/31abhdug/thumb/EFEO_RCA_Avril1921_0001.jpg" width="220" alt="1"></a><br>1</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/31abhdug/view/EFEO_RCA_Avril1921_0002.jpg"><img src="../../img/efeo_rapports_conservation/31abhdug/thumb/EFEO_RCA_Avril1921_0002.jpg" width="220" alt="2"></a><br>2</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/31abhdug/view/EFEO_RCA_Avril1921_0003.jpg"><img src="../../img/efeo_rapports_conservation/31abhdug/thumb/EFEO_RCA_Avril1921_0003.jpg" width="220" alt="3"></a><br>3</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/31abhdug/view/EFEO_RCA_Avril1921_0004.jpg"><img src="../../img/efeo_rapports_conservation/31abhdug/thumb/EFEO_RCA_Avril1921_0004.jpg" width="220" alt="4"></a><br>4</td></tr>
+<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/31abhdug/view/EFEO_RCA_Avril1921_0005.jpg"><img src="../../img/efeo_rapports_conservation/31abhdug/thumb/EFEO_RCA_Avril1921_0005.jpg" width="220" alt="5"></a><br>5</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/31abhdug/view/EFEO_RCA_Avril1921_0006.jpg"><img src="../../img/efeo_rapports_conservation/31abhdug/thumb/EFEO_RCA_Avril1921_0006.jpg" width="220" alt="6"></a><br>6</td></tr>
 </table>

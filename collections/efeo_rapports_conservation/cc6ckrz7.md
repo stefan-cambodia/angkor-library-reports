@@ -8,8 +8,8 @@
 
 Rapport sur les travaux exécutés dans le groupe d&#x27;Angkor pendant le mois d&#x27;Août 1936
 
-1 of 15 pictures so far.
+4 of 15 pictures so far.
 
 <table>
-<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/cc6ckrz7/view/EFEO_RCA_Aout1936_015.jpg"><img src="../../img/efeo_rapports_conservation/cc6ckrz7/thumb/EFEO_RCA_Aout1936_015.jpg" width="220" alt="1"></a><br>1</td></tr>
+<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/cc6ckrz7/view/EFEO_RCA_Aout1936_002.jpg"><img src="../../img/efeo_rapports_conservation/cc6ckrz7/thumb/EFEO_RCA_Aout1936_002.jpg" width="220" alt="1"></a><br>1</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/cc6ckrz7/view/EFEO_RCA_Aout1936_010.jpg"><img src="../../img/efeo_rapports_conservation/cc6ckrz7/thumb/EFEO_RCA_Aout1936_010.jpg" width="220" alt="2"></a><br>2</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/cc6ckrz7/view/EFEO_RCA_Aout1936_012.jpg"><img src="../../img/efeo_rapports_conservation/cc6ckrz7/thumb/EFEO_RCA_Aout1936_012.jpg" width="220" alt="3"></a><br>3</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/cc6ckrz7/view/EFEO_RCA_Aout1936_015.jpg"><img src="../../img/efeo_rapports_conservation/cc6ckrz7/thumb/EFEO_RCA_Aout1936_015.jpg" width="220" alt="4"></a><br>4</td></tr>
 </table>

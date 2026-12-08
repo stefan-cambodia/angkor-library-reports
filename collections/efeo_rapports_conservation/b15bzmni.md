@@ -8,8 +8,9 @@
 
 Rapport sur les travaux exécutés pendant le mois de Juillet 1935
 
-1 of 12 pictures so far.
+7 of 12 pictures so far.
 
 <table>
-<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/b15bzmni/view/EFEO_RCA_Juillet1935_011.jpg"><img src="../../img/efeo_rapports_conservation/b15bzmni/thumb/EFEO_RCA_Juillet1935_011.jpg" width="220" alt="1"></a><br>1</td></tr>
+<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/b15bzmni/view/EFEO_RCA_Juillet1935_002.jpg"><img src="../../img/efeo_rapports_conservation/b15bzmni/thumb/EFEO_RCA_Juillet1935_002.jpg" width="220" alt="1"></a><br>1</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/b15bzmni/view/EFEO_RCA_Juillet1935_005.jpg"><img src="../../img/efeo_rapports_conservation/b15bzmni/thumb/EFEO_RCA_Juillet1935_005.jpg" width="220" alt="2"></a><br>2</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/b15bzmni/view/EFEO_RCA_Juillet1935_007.jpg"><img src="../../img/efeo_rapports_conservation/b15bzmni/thumb/EFEO_RCA_Juillet1935_007.jpg" width="220" alt="3"></a><br>3</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/b15bzmni/view/EFEO_RCA_Juillet1935_008.jpg"><img src="../../img/efeo_rapports_conservation/b15bzmni/thumb/EFEO_RCA_Juillet1935_008.jpg" width="220" alt="4"></a><br>4</td></tr>
+<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/b15bzmni/view/EFEO_RCA_Juillet1935_009.jpg"><img src="../../img/efeo_rapports_conservation/b15bzmni/thumb/EFEO_RCA_Juillet1935_009.jpg" width="220" alt="5"></a><br>5</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/b15bzmni/view/EFEO_RCA_Juillet1935_010.jpg"><img src="../../img/efeo_rapports_conservation/b15bzmni/thumb/EFEO_RCA_Juillet1935_010.jpg" width="220" alt="6"></a><br>6</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/b15bzmni/view/EFEO_RCA_Juillet1935_011.jpg"><img src="../../img/efeo_rapports_conservation/b15bzmni/thumb/EFEO_RCA_Juillet1935_011.jpg" width="220" alt="7"></a><br>7</td></tr>
 </table>

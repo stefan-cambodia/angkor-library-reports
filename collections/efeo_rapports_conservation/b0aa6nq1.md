@@ -1,0 +1,15 @@
+# Rapport de,la Conservation d'Angkor - Semestre 1 1910 original
+
+[Library](../../README.md)
+
+1910 · licence **CC-BY-4.0** · [record and originals on NAKALA](https://nakala.fr/10.34847/nkl.b0aa6nq1)
+
+[EFEO reports of the Conservation](../../collections/efeo_rapports_conservation/README.md)
+
+Rapport sur les travaux exécutés du 1er Janvier au 1er Juillet 1910 au compte de la société d&#x27;Angkor
+
+3 of 4 pictures so far.
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/b0aa6nq1/view/EFEO_RCA_Semestre1-1910_0001.jpg"><img src="../../img/efeo_rapports_conservation/b0aa6nq1/thumb/EFEO_RCA_Semestre1-1910_0001.jpg" width="220" alt="1"></a><br>1</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/b0aa6nq1/view/EFEO_RCA_Semestre1-1910_0002.jpg"><img src="../../img/efeo_rapports_conservation/b0aa6nq1/thumb/EFEO_RCA_Semestre1-1910_0002.jpg" width="220" alt="2"></a><br>2</td><td valign="top" width="25%"><a href="../../img/efeo_rapports_conservation/b0aa6nq1/view/EFEO_RCA_Semestre1-1910_0003.jpg"><img src="../../img/efeo_rapports_conservation/b0aa6nq1/thumb/EFEO_RCA_Semestre1-1910_0003.jpg" width="220" alt="3"></a><br>3</td></tr>
+</table>

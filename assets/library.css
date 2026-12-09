@@ -57,7 +57,7 @@ body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.6
 :lang(zh-Hans) { font-family: var(--font-zh); line-height: 1.75; }
 h1, h2, h3 { line-height: 1.2; margin: 0 0 .6em; letter-spacing: -.01em; }
 :lang(km) :is(h1, h2, h3) { line-height: 1.6; letter-spacing: 0; }
-:lang(zh-Hans) :is(h1, h2, h3) { letter-spacing: 0; }
+:lang(zh-Hans) :is(h1, h2, h3) { letter-spacing: 0; line-height: 1.35; }
 h2 { font-size: clamp(1.4rem, 3.5vw, 1.9rem); margin-top: 2.5rem; }
 h3 { font-size: 1.15rem; }
 p { margin: 0 0 1em; }

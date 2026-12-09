@@ -1,37 +1,99 @@
+{%- comment -%}
+  The Angkor library's page, in the style of the Chantrea site. The language comes from the page's folder
+  (fr/, km/, ru/, zh/; English at the root), its words from _data/i18n.json. The markdown's title and first
+  paragraph (the way back, or the introduction) go in the night band at the top; the rest follows.
+{%- endcomment -%}
+{%- assign seg = page.url | split: '/' -%}
+{%- assign lang = 'en' -%}
+{%- if seg[1] == 'fr' or seg[1] == 'km' or seg[1] == 'ru' or seg[1] == 'zh' -%}{%- assign lang = seg[1] -%}{%- endif -%}
+{%- assign w = site.data.i18n[lang] -%}
+{%- if lang == 'en' -%}{%- assign path = page.url -%}{%- else -%}{%- assign path = page.url | slice: 3, 2000 -%}{%- endif -%}
+{%- assign home = false -%}{%- if path == '/' -%}{%- assign home = true -%}{%- endif -%}
+{%- assign cut = content | split: '</h1>' -%}
+{%- assign title_html = cut[0] | append: '</h1>' -%}
+{%- assign rest = content | remove_first: title_html -%}
+{%- assign cut2 = rest | split: '</p>' -%}
+{%- assign first_p = cut2[0] | append: '</p>' -%}
+{%- assign body = rest | remove_first: first_p -%}
+{%- assign lib = 'https://stefan-cambodia.github.io/angkor-library' | append: w.prefix -%}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ w.hreflang }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.url != "/" and page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
-<meta name="description" content="{{ site.description }}">
-<meta name="color-scheme" content="light dark">
+<title>{% if home %}{{ w.eyebrow }} · {{ w.subtitle }}{% else %}{{ page.title | strip_html }} · {{ w.eyebrow }}{% endif %}</title>
+<meta name="description" content="{{ w.description }}">
+<meta name="theme-color" content="#f3efe6">
+{%- for l in site.data.i18n %}
+<link rel="alternate" hreflang="{{ l[1].hreflang }}" href="{{ site.url }}{{ site.baseurl }}{{ l[1].prefix }}{{ path }}">
+{%- endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.baseurl }}{{ path }}">
 <link rel="stylesheet" href="{{ '/assets/library.css' | relative_url }}">
+<script>try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<script>window.LIBRARY = {{ w | jsonify }};</script>
 <script defer src="{{ '/assets/library.js' | relative_url }}"></script>
 </head>
-<body class="{% if page.url == '/' %}home{% else %}inner{% endif %}">
-<header class="masthead">
-  <div class="wrap">
-    <a class="brand" href="https://stefan-cambodia.github.io/angkor-library/">
-      <svg viewBox="0 0 40 32" aria-hidden="true"><path d="M20 1l3 7h-6zM17 8h6l2 6H15zM15 14h10l3 8H12zM8 13l2 4H6zM32 13l2 4h-4zM5 17h6l1 5H4zM29 17h6l1 5h-8zM2 22h36v3H2zM0 25h40v6H0z"/></svg>
-      <span>Angkor library<small>{{ site.subtitle }}</small></span>
+<body class="{% if home %}home{% else %}inner{% endif %} library-{{ site.library }}">
+<a class="skip-link" href="#content">{{ w.skip }}</a>
+<header class="site-header night">
+  <div class="container site-header__bar">
+    <a class="brand" href="{{ lib }}/">
+      <svg class="logo-mark" width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">
+        <path class="logo-mark__moon" d="M35 3.5a9 9 0 1 0 9.5 11.6A7.2 7.2 0 1 1 35 3.5Z"/>
+        <path class="logo-mark__temple" d="M18 9l2.4 6h-4.8zM15.4 15h5.2l1.8 6h-8.8zM13 21h10l2.4 8H10.6zM6.5 19.5l1.8 4.2H4.7zM29.5 19.5l1.8 4.2h-3.6zM3.8 23.7h5.4l1.1 5.3H2.7zM26.8 23.7h5.4l1.1 5.3h-7.6zM1 29h34v3H1zM0 32h36v5H0z"/>
+        <path class="logo-mark__ground" d="M0 40h46v2H0z"/>
+      </svg>
+      <span class="brand__name">
+        <span class="brand__word">angkor<span class="brand__cursor">_</span></span>
+        <span class="brand__sub"><span>{{ w.brand_sub }}</span><span lang="km">បណ្ណាល័យ</span></span>
+      </span>
     </a>
-    <nav>
-      <a href="https://stefan-cambodia.github.io/angkor-library/temples/">Temples</a>
-      <a href="https://stefan-cambodia.github.io/angkor-library/monuments/">Monuments</a>
-      <a href="https://stefan-cambodia.github.io/angkor-library/#other-collections">Collections</a>
-      <a href="https://stefan-cambodia.github.io/angkor-library-journals/">Journals</a>
-      <a href="https://stefan-cambodia.github.io/angkor-library-reports/">Reports</a>
+    <nav class="main-nav" aria-label="{{ w.menu }}">
+      <ul>
+        <li><a href="{{ lib }}/temples/">{{ w.temples }}</a></li>
+        <li><a href="{{ lib }}/monuments/">{{ w.monuments }}</a></li>
+        <li><a href="{{ lib }}/#collections">{{ w.collections }}</a></li>
+        <li><a href="https://stefan-cambodia.github.io/angkor-library-journals{{ w.prefix }}/">{{ w.journals }}</a></li>
+        <li><a href="https://stefan-cambodia.github.io/angkor-library-reports{{ w.prefix }}/">{{ w.reports }}</a></li>
+      </ul>
     </nav>
+    <div class="site-header__tools">
+      <details class="lang-switcher">
+        <summary>
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"/></g></svg>
+          <span class="sr-only">{{ w.language }} : </span><span class="lang-long">{{ w.label }}</span><span class="lang-short" aria-hidden="true">{{ lang | upcase }}</span>
+        </summary>
+        <nav aria-label="{{ w.language }}">
+          <ul>
+            {%- assign codes = "fr,en,km,ru,zh" | split: "," -%}
+            {%- for code in codes %}{% assign l = site.data.i18n[code] %}
+            <li><a href="{{ site.baseurl }}{{ l.prefix }}{{ path }}" hreflang="{{ l.hreflang }}" lang="{{ l.hreflang }}"{% if code == lang %} aria-current="true"{% endif %}>{{ l.label }}</a></li>
+            {%- endfor %}
+          </ul>
+        </nav>
+      </details>
+      <button type="button" class="theme-toggle" data-label-light="{{ w.to_light }}" data-label-dark="{{ w.to_dark }}" aria-label="{{ w.to_dark }}">
+        <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+        <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+      </button>
+    </div>
   </div>
 </header>
-<main class="wrap">
-{{ content }}
+<section class="page-hero night">
+  <div class="container">
+    <p class="eyebrow">{{ w.eyebrow }} · {{ w.subtitle }}</p>
+    {{ title_html }}
+    <div class="lead">{{ first_p }}</div>
+  </div>
+  <div class="hero__moon" aria-hidden="true"></div>
+</section>
+<main id="content" class="container content">
+{{ body }}
 </main>
-<footer class="colophon">
-  <div class="wrap">
-    <p>Reduced copies of documents published on <a href="https://nakala.fr/">NAKALA</a>, most from the fonds of the Conservation d'Angkor, © École française d'Extrême-Orient. Each keeps the licence of its record. The originals are on NAKALA.</p>
-    <p><a href="{{ site.github.repository_url }}">This library on GitHub</a></p>
+<footer class="site-footer night">
+  <div class="container">
+    <p>{{ w.footer }}</p>
+    <p class="site-footer__legal"><a href="https://github.com/stefan-cambodia{{ site.baseurl }}">{{ w.github }}</a></p>
   </div>
 </footer>
 </body>

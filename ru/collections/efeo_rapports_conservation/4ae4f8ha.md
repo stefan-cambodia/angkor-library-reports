@@ -1,0 +1,15 @@
+# Rapport de la Conservation d'Angkor - Mars 1926A original
+
+[Библиотека](../../../ru/README.md)
+
+1926 · лицензия **CC-BY-4.0** · [запись и оригиналы на NAKALA](https://nakala.fr/10.34847/nkl.4ae4f8ha)
+
+[Отчёты Conservation (EFEO)](../../../ru/collections/efeo_rapports_conservation/README.md)
+
+Rapport sur les travaux exécutés dans le groupe d&#x27;Angkor pendant le mois de mars 1926
+
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../../img/efeo_rapports_conservation/4ae4f8ha/view/EFEO_RCA_Mars1926A_0001.jpg"><img src="../../../img/efeo_rapports_conservation/4ae4f8ha/thumb/EFEO_RCA_Mars1926A_0001.jpg" width="220" alt="1"></a><br>1</td><td valign="top" width="25%"><a href="../../../img/efeo_rapports_conservation/4ae4f8ha/view/EFEO_RCA_Mars1926A_0002.jpg"><img src="../../../img/efeo_rapports_conservation/4ae4f8ha/thumb/EFEO_RCA_Mars1926A_0002.jpg" width="220" alt="2"></a><br>2</td><td valign="top" width="25%"><a href="../../../img/efeo_rapports_conservation/4ae4f8ha/view/EFEO_RCA_Mars1926A_0003.jpg"><img src="../../../img/efeo_rapports_conservation/4ae4f8ha/thumb/EFEO_RCA_Mars1926A_0003.jpg" width="220" alt="3"></a><br>3</td><td valign="top" width="25%"><a href="../../../img/efeo_rapports_conservation/4ae4f8ha/view/EFEO_RCA_Mars1926A_0004.jpg"><img src="../../../img/efeo_rapports_conservation/4ae4f8ha/thumb/EFEO_RCA_Mars1926A_0004.jpg" width="220" alt="4"></a><br>4</td></tr>
+<tr><td valign="top" width="25%"><a href="../../../img/efeo_rapports_conservation/4ae4f8ha/view/EFEO_RCA_Mars1926A_0005.jpg"><img src="../../../img/efeo_rapports_conservation/4ae4f8ha/thumb/EFEO_RCA_Mars1926A_0005.jpg" width="220" alt="5"></a><br>5</td><td valign="top" width="25%"><a href="../../../img/efeo_rapports_conservation/4ae4f8ha/view/EFEO_RCA_Mars1926A_0006.jpg"><img src="../../../img/efeo_rapports_conservation/4ae4f8ha/thumb/EFEO_RCA_Mars1926A_0006.jpg" width="220" alt="6"></a><br>6</td><td valign="top" width="25%"><a href="../../../img/efeo_rapports_conservation/4ae4f8ha/view/EFEO_RCA_Mars1926A_0007.jpg"><img src="../../../img/efeo_rapports_conservation/4ae4f8ha/thumb/EFEO_RCA_Mars1926A_0007.jpg" width="220" alt="7"></a><br>7</td></tr>
+</table>

@@ -3,23 +3,52 @@
   "use strict";
   var main = document.querySelector("main");
   if (!main) return;
+  var W = window.LIBRARY || {};
+  var say = function (key, n, fallback) { return (W[key] || fallback).replace("{n}", n); };
+
+  // the light and dark themes, as on the Chantrea site: the choice is kept under the same key
+  var root = document.documentElement, mq = window.matchMedia("(prefers-color-scheme: dark)");
+  var theme = function () { return root.dataset.theme || (mq.matches ? "dark" : "light"); };
+  function syncTheme() {
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.content = theme() === "dark" ? "#0b1220" : "#f3efe6";
+    document.querySelectorAll(".theme-toggle").forEach(function (b) {
+      b.setAttribute("aria-label", theme() === "dark" ? b.dataset.labelLight : b.dataset.labelDark);
+    });
+  }
+  document.querySelectorAll(".theme-toggle").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var next = theme() === "dark" ? "light" : "dark";
+      root.dataset.theme = next;
+      try { localStorage.setItem("theme", next); } catch (e) {}
+      syncTheme();
+    });
+  });
+  if (mq.addEventListener) mq.addEventListener("change", syncTheme);
+  syncTheme();
+
+  // the language menu closes when one clicks elsewhere
+  document.addEventListener("click", function (e) {
+    document.querySelectorAll(".lang-switcher[open]").forEach(function (d) { if (!d.contains(e.target)) d.open = false; });
+  });
 
   // the libraries' own GitHub links lead to their pages here
   if (location.hostname.endsWith("github.io")) {
     main.querySelectorAll('a[href^="https://github.com/stefan-cambodia/angkor-library"]').forEach(function (a) {
-      var m = a.getAttribute("href").match(/^https:\/\/github\.com\/stefan-cambodia\/(angkor-library[\w-]*)\/?$/);
-      if (m) a.href = "https://stefan-cambodia.github.io/" + m[1] + "/";
+      var m = a.getAttribute("href").match(/^https:\/\/github\.com\/stefan-cambodia\/(angkor-library[\w-]*)(?:\/tree\/main\/(fr|km|ru|zh))?\/?$/);
+      if (m) a.href = "https://stefan-cambodia.github.io/" + m[1] + "/" + (m[2] ? m[2] + "/" : "");
     });
   }
 
   // the navigation marks where the reader is: the longest link the address starts with
   var here = location.href.split("#")[0], best = null;
-  document.querySelectorAll(".masthead nav a").forEach(function (a) {
+  document.querySelectorAll(".main-nav a").forEach(function (a) {
     var h = a.href.split("#")[0];
     if (a.hash) return;
     if (here.indexOf(h) === 0 && (!best || h.length > best.href.length)) best = a;
   });
-  if (best) best.classList.add("here");
+  if (!best && /\/collections\//.test(location.pathname)) best = document.querySelector('.main-nav a[href$="#collections"]');
+  if (best) best.setAttribute("aria-current", "page");
 
   // a filter above any list or gallery of more than 12 entries
   main.querySelectorAll("table").forEach(function (table) {
@@ -28,9 +57,11 @@
     if (items.length <= 12) return;
     var box = document.createElement("div");
     box.className = "filter";
-    box.innerHTML = '<input type="search" placeholder="Filter these ' + items.length + ' entries" aria-label="Filter"><span></span>';
+    box.innerHTML = '<input type="search"><span aria-live="polite"></span>';
     table.parentNode.insertBefore(box, table);
     var input = box.querySelector("input"), out = box.querySelector("span");
+    input.placeholder = say("filter", items.length, "Filter these {n} entries");
+    input.setAttribute("aria-label", input.placeholder);
     var fold = function (s) { return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
     var texts = Array.prototype.map.call(items, function (el) { return fold(el.textContent); });
     input.addEventListener("input", function () {
@@ -40,7 +71,7 @@
         el.style.display = ok ? "" : "none";
         if (ok) shown++;
       });
-      out.textContent = words.length ? shown + " shown" : "";
+      out.textContent = words.length ? say("shown", shown, "{n} shown") : "";
     });
   });
 
@@ -57,11 +88,16 @@
   v.setAttribute("aria-modal", "true");
   v.innerHTML =
     '<div class="viewer-bar"><span class="count"></span><span class="spacer"></span>' +
-    '<button type="button" class="fit">Fit</button><a class="full" target="_blank" rel="noopener">Reading copy</a>' +
-    '<button type="button" class="close" aria-label="Close">Close ✕</button></div>' +
-    '<div class="viewer-stage"><button type="button" class="prev" aria-label="Previous">‹</button>' +
-    '<img alt=""><button type="button" class="next" aria-label="Next">›</button></div>' +
+    '<button type="button" class="fit"></button><a class="full" target="_blank" rel="noopener"></a>' +
+    '<button type="button" class="close"></button></div>' +
+    '<div class="viewer-stage"><button type="button" class="prev">‹</button>' +
+    '<img alt=""><button type="button" class="next">›</button></div>' +
     '<div class="viewer-caption"></div>';
+  v.querySelector(".fit").textContent = say("fit", "", "Fit");
+  v.querySelector(".full").textContent = say("reading_copy", "", "Reading copy");
+  v.querySelector(".close").textContent = say("close", "", "Close") + " ✕";
+  v.querySelector(".prev").setAttribute("aria-label", say("previous", "", "Previous"));
+  v.querySelector(".next").setAttribute("aria-label", say("next", "", "Next"));
   document.body.appendChild(v);
   var stage = v.querySelector(".viewer-stage"), img = stage.querySelector("img");
   var index = 0, scale = 1, x = 0, y = 0, last = null;

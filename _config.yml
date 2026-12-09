@@ -1,6 +1,7 @@
 title: Angkor library
-subtitle: Reports of the Conservation
-description: The documents behind the 3D models of the temples of Angkor - EFEO drawings, photographs, maps, excavation journals and reports - in reduced copies linked to their originals on NAKALA.
+library: reports
+url: https://stefan-cambodia.github.io
+baseurl: /angkor-library-reports
 markdown: kramdown
 kramdown:
   input: GFM

@@ -1,0 +1,14 @@
+# Rapport de la Conservation d'Angkor - Juin 1930A original
+
+[Библиотека](../../../ru/README.md)
+
+1930 · лицензия **CC-BY-4.0** · [запись и оригиналы на NAKALA](https://nakala.fr/10.34847/nkl.6bcegifj)
+
+[Отчёты Conservation (EFEO)](../../../ru/collections/efeo_rapports_conservation/README.md)
+
+Budget de l&#x27;exercice 1930 : Relevé des dépenses effectuées pendant le mois de Juin 1930
+
+
+<table>
+<tr><td valign="top" width="25%"><a href="../../../img/efeo_rapports_conservation/6bcegifj/view/EFEO_RCA_Juin1930A_001.jpg"><img src="../../../img/efeo_rapports_conservation/6bcegifj/thumb/EFEO_RCA_Juin1930A_001.jpg" width="220" alt="1"></a><br>1</td></tr>
+</table>

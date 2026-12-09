@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.url != "/" and page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="{{ '/assets/library.css' | relative_url }}">
+<script defer src="{{ '/assets/library.js' | relative_url }}"></script>
+</head>
+<body class="{% if page.url == '/' %}home{% else %}inner{% endif %}">
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="https://stefan-cambodia.github.io/angkor-library/">
+      <svg viewBox="0 0 40 32" aria-hidden="true"><path d="M20 1l3 7h-6zM17 8h6l2 6H15zM15 14h10l3 8H12zM8 13l2 4H6zM32 13l2 4h-4zM5 17h6l1 5H4zM29 17h6l1 5h-8zM2 22h36v3H2zM0 25h40v6H0z"/></svg>
+      <span>Angkor library<small>{{ site.subtitle }}</small></span>
+    </a>
+    <nav>
+      <a href="https://stefan-cambodia.github.io/angkor-library/temples/">Temples</a>
+      <a href="https://stefan-cambodia.github.io/angkor-library/monuments/">Monuments</a>
+      <a href="https://stefan-cambodia.github.io/angkor-library/#other-collections">Collections</a>
+      <a href="https://stefan-cambodia.github.io/angkor-library-journals/">Journals</a>
+      <a href="https://stefan-cambodia.github.io/angkor-library-reports/">Reports</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+{{ content }}
+</main>
+<footer class="colophon">
+  <div class="wrap">
+    <p>Reduced copies of documents published on <a href="https://nakala.fr/">NAKALA</a>, most from the fonds of the Conservation d'Angkor, © École française d'Extrême-Orient. Each keeps the licence of its record. The originals are on NAKALA.</p>
+    <p><a href="{{ site.github.repository_url }}">This library on GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>

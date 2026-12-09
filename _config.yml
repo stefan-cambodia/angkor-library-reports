@@ -2,6 +2,7 @@ title: Angkor library
 library: reports
 url: https://stefan-cambodia.github.io
 baseurl: /angkor-library-reports
+chantrea: https://stefan-cambodia.github.io/chantrea
 markdown: kramdown
 kramdown:
   input: GFM
